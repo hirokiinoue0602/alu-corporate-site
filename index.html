@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アル株式会社 | AI × エンタメで、クリエイティブを加速する</title>
+  <meta name="description" content="アル株式会社は「クリエイティブ活動が加速する世界を実現する」をミッションに、AI×エンターテインメント領域のサービス開発とPodcast事業を展開しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="785555a.svg" alt="アル株式会社" class="logo-img" />
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">私たちについて</a>
+        <a href="#business" class="nav-link">事業内容</a>
+        <a href="#podcast" class="nav-link">Podcast</a>
+        <a href="#company" class="nav-link">会社概要</a>
+        <a href="#news" class="nav-link">ニュース</a>
+        <a href="#contact" class="nav-link nav-link--cta">お問い合わせ</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-shapes">
+        <div class="hero-shape hero-shape--1"></div>
+        <div class="hero-shape hero-shape--2"></div>
+        <div class="hero-shape hero-shape--3"></div>
+        <div class="hero-shape hero-shape--4"></div>
+        <div class="hero-shape hero-shape--5"></div>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">AI × Entertainment</p>
+      <div class="hero-doodle" aria-hidden="true">
+        <span class="doodle-star">✦</span>
+        <span class="doodle-star">✦</span>
+        <span class="doodle-star">✦</span>
+      </div>
+      <h1 class="hero-title" data-scramble>
+        AIとコンテンツの力で<br>
+        <span class="hero-title-accent">インターネット</span>を<br>
+        良くする
+      </h1>
+      <p class="hero-subtitle">
+        AIとエンターテインメントの力で、<br class="sp-only">すべてのクリエイターの可能性を広げる。<br>
+        健全なインターネットコンテンツの未来を、<br class="sp-only">Podcastから創る。
+      </p>
+      <div class="hero-actions">
+        <a href="#business" class="btn btn-primary magnetic-btn">事業内容を見る</a>
+        <a href="#podcast" class="btn btn-secondary magnetic-btn">Podcastを聴く</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- News Section -->
+  <section class="section section-news" id="news">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">News</span>
+        <h2 class="section-title">ニュース</h2>
+      </div>
+      <div class="news-list">
+        <a href="#" class="news-item">
+          <time class="news-date">2025.01</time>
+          <span class="news-tag">サービス</span>
+          <span class="news-title">コミコパ リニューアル＆機能アップデートのお知らせ</span>
+        </a>
+        <a href="#" class="news-item">
+          <time class="news-date">2024.12</time>
+          <span class="news-tag">Podcast</span>
+          <span class="news-title">ハイパー起業ラジオが各プラットフォームで配信中</span>
+        </a>
+        <a href="#" class="news-item">
+          <time class="news-date">2024.10</time>
+          <span class="news-tag">サービス</span>
+          <span class="news-title">MANGA Plus Universe グローバル展開の進捗について</span>
+        </a>
+        <a href="#" class="news-item">
+          <time class="news-date">2024.08</time>
+          <span class="news-tag">会社</span>
+          <span class="news-title">DE&Iの取り組みについて</span>
+        </a>
+      </div>
+      <div class="news-more">
+        <a href="#" class="btn btn-outline">ニュース一覧を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave divider -->
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#FFFDF5"/></svg>
+  </div>
+
+  <!-- About Section -->
+  <section class="section section-about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">私たちについて</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <h3 class="about-mission-label">Mission</h3>
+          <p class="about-mission">"クリエイティブ活動が加速する世界を実現する"</p>
+          <span class="handwritten-note" aria-hidden="true">We believe in creators!</span>
+          <p class="about-text">
+            アル株式会社は、AI技術とエンターテインメントの融合を通じて、クリエイターの創造活動を支援するテクノロジーカンパニーです。
+          </p>
+          <p class="about-text">
+            漫画・コンテンツ領域における<strong>AI×エンタメのサービス開発</strong>と、インターネットコンテンツの健全化に貢献する<strong>Podcast事業</strong>を二つの柱として、新しいクリエイターエコノミーの構築に挑戦しています。
+          </p>
+        </div>
+        <div class="about-values">
+          <div class="value-card">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <h4>AI × エンタメ</h4>
+            <p>最先端のAI技術をエンターテインメント領域に応用し、クリエイターの創作活動を根本から変革します</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+            </div>
+            <h4>Podcast</h4>
+            <p>長尺の音声コンテンツを通じて、質の高い情報発信とインターネットコンテンツの健全化を推進します</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h4>事業づくり</h4>
+            <p>大手出版社との共同開発など、スタートアップならではのスピードで新規事業を次々と生み出します</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave divider -->
+  <div class="wave-divider wave-divider--flip">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,0 720,80 1080,20 C1260,0 1380,30 1440,40 L1440,80 L0,80 Z" fill="#FFFFFF"/></svg>
+  </div>
+
+  <!-- Business Section -->
+  <section class="section section-business" id="business">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Business</span>
+        <h2 class="section-title">事業内容</h2>
+        <p class="section-desc">AI技術とクリエイティブの融合で、新しい価値を創造する</p>
+      </div>
+
+      <!-- AI × Entertainment -->
+      <div class="business-category">
+        <div class="business-category-header">
+          <span class="business-category-badge stamp-badge">Core</span>
+          <h3 class="business-category-title">AI × Entertainment</h3>
+          <p class="business-category-desc">エンターテインメント領域にAIを活用し、クリエイターと読者の双方に新しい体験を提供します</p>
+        </div>
+        <div class="business-cards">
+          <div class="business-card business-card--featured tilt-card">
+            <div class="business-card-thumb">
+              <img src="https://prcdn.freetls.fastly.net/release_image/41122/50/41122-50-e03e54d902751cdec7ff71e2d72cb5cc-593x334.png" alt="Comic-Copilot コミコパ" />
+            </div>
+            <div class="business-card-body">
+              <div class="business-card-tag">集英社少年ジャンプ+共同開発</div>
+              <h4 class="business-card-title">Comic-Copilot<br><span class="business-card-title-jp">コミコパ</span></h4>
+              <p class="business-card-desc">ChatGPTを活用した漫画制作サポートAI。ネーム作成、セリフの添削、キャラクター名の提案など、漫画家の創作活動を24時間サポートします。</p>
+              <a href="https://comic-copilot.ai/" target="_blank" rel="noopener noreferrer" class="btn btn-detail btn-detail--light">詳細を見る</a>
+            </div>
+          </div>
+          <div class="business-card tilt-card">
+            <div class="business-card-thumb">
+              <img src="https://prcdn.freetls.fastly.net/release_image/41122/61/41122-61-3b36e1a20e54647562f0d8485f3deac6-1280x670.png" alt="MANGA Plus Universe" />
+            </div>
+            <div class="business-card-body">
+              <div class="business-card-tag">集英社と共同展開</div>
+              <h4 class="business-card-title">MANGA Plus<br>Universe</h4>
+              <p class="business-card-desc">AI翻訳技術を使用したグローバル漫画コミュニティ。言語の壁を超えて、世界中の漫画ファンをつなぎます。</p>
+              <a href="https://mangaplusuniverse.com/" target="_blank" rel="noopener noreferrer" class="btn btn-detail">詳細を見る</a>
+            </div>
+          </div>
+          <div class="business-card tilt-card">
+            <div class="business-card-thumb">
+              <img src="https://prcdn.freetls.fastly.net/release_image/41122/64/41122-64-de0dae3d38e08a21fd2f067b761f9f4d-812x342.png" alt="FanSpire" />
+            </div>
+            <div class="business-card-body">
+              <div class="business-card-tag">クリエイター支援</div>
+              <h4 class="business-card-title">FanSpire</h4>
+              <p class="business-card-desc">IPグッズの制作・販売ができるショップ構築サービス。クリエイターが自分の作品をファンに届けるための仕組みを提供します。</p>
+              <a href="https://fanspire.jp/" target="_blank" rel="noopener noreferrer" class="btn btn-detail">詳細を見る</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Services -->
+      <div class="business-category">
+        <div class="business-category-header">
+          <h3 class="business-category-title">その他のサービス</h3>
+        </div>
+        <div class="business-cards business-cards--compact">
+          <div class="business-card business-card--small tilt-card">
+            <div class="business-card-thumb">
+              <img src="https://alu-web-herokuapp-com.global.ssl.fastly.net/article_images/1690161895642?auto=webp&format=jpg&width=1200" alt="アル" />
+            </div>
+            <div class="business-card-body">
+              <h4 class="business-card-title">アル</h4>
+              <p class="business-card-desc">漫画メディア・コミュニティサービス。漫画好きが集まり、作品の魅力を共有するプラットフォーム。</p>
+              <a href="https://alu.jp/" target="_blank" rel="noopener noreferrer" class="btn btn-detail">詳細を見る</a>
+            </div>
+          </div>
+          <div class="business-card business-card--small tilt-card">
+            <div class="business-card-thumb">
+              <img src="https://assets.st-note.com/production/uploads/images/124893621/e22a5de3ba754751921548abb61dee82.png?fit=bounds&format=jpeg&height=1024&quality=85&width=1024" alt="アル開発室" />
+            </div>
+            <div class="business-card-body">
+              <h4 class="business-card-title">アル開発室</h4>
+              <p class="business-card-desc">サービスづくりとスタートアップの"今とこれから"をのぞける会員制ビジネスメディア。</p>
+              <a href="https://kensuu.com/m/m67eb83cf719e" target="_blank" rel="noopener noreferrer" class="btn btn-detail">詳細を見る</a>
+            </div>
+          </div>
+          <div class="business-card business-card--small tilt-card">
+            <div class="business-card-thumb">
+              <img src="https://sloth-nft.life/images/top/banner_sloth_body.png" alt="NFT事業 sloth" />
+            </div>
+            <div class="business-card-body">
+              <h4 class="business-card-title">NFT事業</h4>
+              <p class="business-card-desc">「marimo」「sloth（すろーす）」など、コミュニティと共に育てるNFTプロジェクト。</p>
+              <a href="https://sloth-nft.life/" target="_blank" rel="noopener noreferrer" class="btn btn-detail">詳細を見る</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Podcast Section -->
+  <section class="section section-podcast" id="podcast">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="section-label">Podcast</span>
+        <h2 class="section-title">インターネットを、<br class="sp-only">もっと豊かに</h2>
+        <p class="section-desc">短尺コンテンツが溢れる時代に、長尺の音声コンテンツで質の高い学びを届ける。<br>Podcast事業を通じて、インターネットコンテンツの健全化に取り組んでいます。</p>
+      </div>
+
+      <div class="podcast-vision">
+        <div class="podcast-vision-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M24 12v12l8 4"/>
+          </svg>
+        </div>
+        <h3>なぜPodcastなのか</h3>
+        <p>SNSの短い投稿では伝えきれない深い知見や思考を、長時間の音声コンテンツとして届けることで、リスナーに本質的な学びを提供します。断片的な情報消費から、じっくりとした理解へ。インターネットコンテンツのあり方を、音声メディアから変えていきます。</p>
+      </div>
+
+      <div class="podcast-grid">
+        <a href="https://open.spotify.com/show/1jqqag2PGUtWIHgQ2AU9zg" target="_blank" rel="noopener noreferrer" class="podcast-card">
+          <div class="podcast-card-visual">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/3b/c6/f7/3bc6f796-376e-f51e-e7a1-116b80912cc8/mza_14417154903775641521.jpg/600x600bb.jpg" alt="ハイパー起業ラジオ" />
+          </div>
+          <div class="podcast-card-content">
+            <span class="podcast-card-badge">人気番組</span>
+            <h4>ハイパー起業ラジオ</h4>
+            <p>IT批評家・尾原和啓氏と、20年以上インターネットサービスに携わるけんすうが、スタートアップに役立つビジネストピックを深掘りする番組。</p>
+            <div class="podcast-platforms">
+              <span>Spotify</span>
+              <span>Apple Podcasts</span>
+              <span>Amazon Music</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/show/24dWQdih85kk6TKa58VrGV" target="_blank" rel="noopener noreferrer" class="podcast-card">
+          <div class="podcast-card-visual">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/e5/c5/bfe5c5da-2117-c9bb-4cff-1d2d900bfc6c/mza_4148427085251035606.jpg/600x600bb.jpg" alt="深井・けんすうのまぼろし会議" />
+          </div>
+          <div class="podcast-card-content">
+            <h4>まぼろし会議</h4>
+            <p>COTEN代表の深井龍之介氏と、けんすうが「今話したいこと」を自由に語る、1週間限定公開の実験的Podcast。</p>
+            <div class="podcast-platforms">
+              <span>Spotify</span>
+              <span>Apple Podcasts</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/show/4CcQlw0zqIRvWsO4sR2GuV" target="_blank" rel="noopener noreferrer" class="podcast-card">
+          <div class="podcast-card-visual">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/c8/34/a9c834eb-8be3-d198-376c-61ff1457f730/mza_10630730981758151080.jpg/600x600bb.jpg" alt="限界突破ライフハック" />
+          </div>
+          <div class="podcast-card-content">
+            <h4>限界突破ライフハック</h4>
+            <p>毎朝3時45分に起きる田中渓と、様々なガジェットを使い倒すけんすう。何事も「限界突破」してしまう二人が、日常生活のハックについて語る番組。</p>
+            <div class="podcast-platforms">
+              <span>Spotify</span>
+              <span>Apple Podcasts</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/show/2thIuyUXldHzxGY6NZE4AH" target="_blank" rel="noopener noreferrer" class="podcast-card">
+          <div class="podcast-card-visual">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a9/28/24/a92824c1-c8c9-29e9-af88-865aff6e5a17/mza_11898139950859366453.jpg/600x600bb.jpg" alt="ご神託ラジオ" />
+          </div>
+          <div class="podcast-card-content">
+            <h4>ご神託ラジオ</h4>
+            <p>悩みや相談に対して、AI＝"神"から"御神託"という形で絶対的な答えを得るラジオ番組。箕輪とけんすうが、その神託に対して理論を展開しトークします。</p>
+            <div class="podcast-platforms">
+              <span>Spotify</span>
+              <span>Apple Podcasts</span>
+              <span>Amazon Music</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/show/75eqMFIf3hPQ9ynti0qfpV" target="_blank" rel="noopener noreferrer" class="podcast-card">
+          <div class="podcast-card-visual">
+            <img src="https://s3-us-west-2.amazonaws.com/anchor-generated-image-bank/staging/podcast_uploaded_nologo400/44564378/44564378-1759894246561-b6ef19395206b.jpg" alt="世界システムラジオ" />
+          </div>
+          <div class="podcast-card-content">
+            <h4>世界システムラジオ</h4>
+            <p>世界はシステムで動いている。社会構造や文化現象を、学術的・哲学的なフレームワークから多角的に解説するラジオ番組。</p>
+            <div class="podcast-platforms">
+              <span>Spotify</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Section -->
+  <section class="section section-company" id="company">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Company</span>
+        <h2 class="section-title">会社概要</h2>
+      </div>
+      <div class="company-grid">
+        <div class="company-info">
+          <table class="company-table">
+            <tbody>
+              <tr><th>会社名</th><td>アル株式会社</td></tr>
+              <tr><th>英語表記</th><td>Alu Inc.</td></tr>
+              <tr><th>設立</th><td>2018年7月</td></tr>
+              <tr><th>代表取締役</th><td>古川健介（けんすう）</td></tr>
+              <tr><th>所在地</th><td>東京都渋谷区神宮前6-23-4 桑野ビル2階</td></tr>
+              <tr><th>事業内容</th><td>AI×エンターテインメント領域のWebサービス企画・開発・運営、Podcast事業</td></tr>
+              <tr><th>主要株主</th><td>グロービス・キャピタル・パートナーズ 他</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="company-ceo">
+          <div class="ceo-card">
+            <div class="ceo-avatar">
+              <img src="https://imart.tokyo/2025/wp-content/uploads/2025-1002-1634-0833.png" alt="古川健介（けんすう）" />
+            </div>
+            <div class="ceo-info">
+              <span class="ceo-role">代表取締役</span>
+              <h4 class="ceo-name">古川 健介<span class="ceo-alias">けんすう</span></h4>
+              <p class="ceo-bio">学生時代からインターネットサービスに携わり、2006年リクルート入社。2009年にnanapi創業、2014年にKDDIグループへ。2018年にアル株式会社を創業。20年以上にわたるインターネット業界での経験を活かし、AI×エンタメの新しい可能性を追求している。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="section-header section-header--light">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">お問い合わせ</h2>
+          <p class="section-desc">事業に関するご相談、取材依頼、採用に関するお問い合わせなど、<br>お気軽にご連絡ください。</p>
+        </div>
+        <div class="contact-actions">
+          <a href="https://alu.co.jp/inquiry" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg magnetic-btn">お問い合わせはこちら</a>
+          <div class="contact-links">
+            <a href="#" class="contact-link">採用情報</a>
+            <a href="#" class="contact-link">プレスキット</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave divider -->
+  <div class="wave-divider" style="background: var(--color-dark);">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,20 C480,60 960,0 1440,30 L1440,60 L0,60 Z" fill="#1A1A1A"/></svg>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="785555a.svg" alt="アル株式会社" class="logo-img" />
+          <p class="footer-tagline">AI × Entertainment で、<br>クリエイティブを加速する</p>
+        </div>
+        <div class="footer-nav">
+          <div class="footer-nav-group">
+            <h5>Company</h5>
+            <a href="#about">私たちについて</a>
+            <a href="#company">会社概要</a>
+            <a href="#news">ニュース</a>
+          </div>
+          <div class="footer-nav-group">
+            <h5>Business</h5>
+            <a href="#business">事業内容</a>
+            <a href="#podcast">Podcast</a>
+          </div>
+          <div class="footer-nav-group">
+            <h5>Others</h5>
+            <a href="#contact">お問い合わせ</a>
+            <a href="#">採用情報</a>
+            <a href="#">プライバシーポリシー</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Alu Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
